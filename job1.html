@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>面包店</title>
+    <style>
+        body {
+            font-family: '宋体';
+            background-color: #d2b48c; /* 浅棕色背景 */
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #8c510a; /* 深棕色 */
+            color: white;
+        }
+
+        .nav a {
+            margin: 0 10px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .banner {
+            text-align: center;
+            background-image: url('bread-background.jpg'); /* 替换为面包背景图片 */
+            padding: 50px 0;
+            color: white;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+
+        .product {
+            text-align: center;
+            background-color: #ffa50020; /* 橙色透明背景 */
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        .footer {
+            background-color: #8c510a; /* 深棕色 */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .tiffany-blue {
+            color: #0abab5; /* 提夫尼蓝色 */
+            font-weight: bold;
+        }
+
+        .rolex-green {
+            color: #008000; /* 劳力士绿色 */
+            font-family: '仿宋体';
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div>面包标志</div>
+        <div class="nav">
+            <a href="#">首页</a>
+            <a href="#">产品世界</a>
+            <a href="#">季节特选</a>
+            <a href="#">面包工艺</a>
+            <a href="#">门店分布</a>
+            <a href="#">会员福利</a>
+            <a href="#">联系我们</a>
+        </div>
+    </div>
+
+    <div class="banner">
+        <h1>你的每日面包</h1>
+    </div>
+
+    <div class="content">
+        <h2>产品介绍</h2>
+        <div class="products">
+            <div class="product">
+                <img src="birthday-cake.jpg" alt="生日蛋糕" width="150">
+                <p>生日蛋糕</p>
+            </div>
+            <div class="product">
+                <img src="bread-toast.jpg" alt="面包吐司" width="150">
+                <p>面包吐司</p>
+            </div>
+            <div class="product">
+                <img src="snack.jpg" alt="零食点心" width="150">
+                <p>零食点心</p>
+            </div>
+            <div class="product">
+                <img src="gift-custom.jpg" alt="伴手礼定制" width="150">
+                <p>伴手礼定制</p>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">古法工艺</div>
+            <div class="feature">进口原料</div>
+            <div class="feature">现烤现卖</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>联系方式</p>
+        <p>地址: 山东省济南市 XXX</p>
+        <p>电话: XXX XXXX XXXX</p>
+        <p>邮箱: xvx@xxx.com</p>
+        <p>营业时间: 周一至周日 08:00 - 22:00 节假日正常营业</p>
+        <p>快速链接: <a href="#">首页</a> | <a href="#">产品世界</a> | <a href="#">联系我们</a></p>
+        <p class="tiffany-blue">这是提夫尼蓝色的文字，宋体加粗</p>
+        <p class="rolex-green">这是劳力士绿色的文字，仿宋体</p>
+    </div>
+</body>
+
+</html>
